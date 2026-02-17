@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>📝 3D Notes App</h1>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search notes...">
+            <button id="addNoteBtn">Add Note</button>
+        </div>
+        <div id="notesContainer" class="notes-container"></div>
+    </div>
+
+    <!-- Modal for adding/editing notes -->
+    <div id="noteModal" class="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Add Note</h2>
+            <textarea id="noteText" placeholder="Type your note here..."></textarea>
+            <div class="modal-buttons">
+                <button id="saveNoteBtn">Save</button>
+                <button id="cancelBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
